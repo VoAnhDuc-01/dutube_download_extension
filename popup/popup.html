@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Downloader Pro</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="logo-group">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20">
+            <path fill="currentColor" d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="app-title">YT Downloader Pro</h1>
+          <span class="app-subtitle">Tải Thẳng Về Máy (Không qua trung gian)</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- URL Input Section -->
+    <div class="url-input-container">
+      <div class="input-wrapper">
+        <input type="text" id="input-yt-url" placeholder="Dán link YouTube (https://youtube.com/watch?v=...)" spellcheck="false" />
+        <button id="btn-fetch-url" class="btn-fetch">Phân tích</button>
+      </div>
+    </div>
+
+    <!-- Loading State -->
+    <div id="loading-state" class="state-container hidden">
+      <div class="spinner"></div>
+      <p id="loading-text">Đang trích xuất đường dẫn tải trực tiếp...</p>
+    </div>
+
+    <!-- Video Preview Card -->
+    <div id="video-preview-card" class="video-preview-card hidden">
+      <div class="thumb-container">
+        <img id="video-thumb" src="" alt="Thumbnail" />
+        <span id="video-duration-badge" class="duration-badge">00:00</span>
+      </div>
+      <div class="video-meta">
+        <h3 id="video-title" class="video-title">Tiêu đề video</h3>
+        <p id="video-author" class="video-author">Kênh YouTube</p>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs" id="nav-tabs">
+      <button class="nav-tab active" data-tab="tab-video">🎬 Video MP4</button>
+      <button class="nav-tab" data-tab="tab-audio">🎵 Nhạc gốc M4A</button>
+      <button class="nav-tab" data-tab="tab-thumb">🖼️ Ảnh bìa</button>
+      <button class="nav-tab" data-tab="tab-history">📜 Lịch sử</button>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="tab-panels">
+      <!-- Tab Video -->
+      <section id="tab-video" class="tab-panel active">
+        <div class="format-list" id="video-list">
+          <p class="empty-state">Đang chờ phân tích video...</p>
+        </div>
+      </section>
+
+      <!-- Tab Audio -->
+      <section id="tab-audio" class="tab-panel">
+        <div class="format-list" id="audio-list">
+          <p class="empty-state">Đang chờ phân tích video...</p>
+        </div>
+      </section>
+
+      <!-- Tab Thumbnail -->
+      <section id="tab-thumb" class="tab-panel">
+        <div class="format-list" id="thumb-list">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Tab History -->
+      <section id="tab-history" class="tab-panel">
+        <div class="history-header">
+          <span>Lịch sử tải gần đây</span>
+          <button id="btn-clear-history" class="text-btn">Xóa lịch sử</button>
+        </div>
+        <div class="history-list" id="history-list">
+          <p class="empty-state">Chưa có lịch sử tải nào.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="popup-toast" class="popup-toast hidden"></div>
+  </div>
+
+  <script src="../lib/yt-helpers.js"></script>
+  <script src="../lib/download-service.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
