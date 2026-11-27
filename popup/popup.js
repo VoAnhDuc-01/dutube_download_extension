@@ -143,8 +143,8 @@
     videoList.innerHTML = '';
 
     const formats = [
-      { height: 720, name: 'MP4 720p HD', badge: 'badge-blue', badgeText: 'HD', desc: 'Độ phân giải chuẩn HD sắc nét, đủ tiếng và hình' },
       { height: 1080, name: 'MP4 1080p Full HD', badge: 'badge-red', badgeText: 'FHD', desc: 'Chất lượng cao nhất, cực kỳ sắc nét' },
+      { height: 720, name: 'MP4 720p HD', badge: 'badge-blue', badgeText: 'HD', desc: 'Độ phân giải chuẩn HD sắc nét, đủ tiếng và hình' },
       { height: 480, name: 'MP4 480p SD', badge: 'badge-purple', badgeText: 'SD', desc: 'Dung lượng nhẹ, phù hợp máy cấu hình vừa' },
       { height: 360, name: 'MP4 360p (Đủ tiếng)', badge: 'badge-green', badgeText: 'Nhanh nhất', desc: 'Tải nhanh nhất, tiết kiệm dữ liệu' }
     ];

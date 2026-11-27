@@ -349,8 +349,8 @@
     // 1. VIDEO TAB
     if (tabName === 'video') {
       const formats = [
-        { height: 720, label: 'MP4 720p HD', badge: 'HD 720p', badgeColor: '#0284c7', desc: 'Độ phân giải chuẩn HD sắc nét, âm thanh đầy đủ' },
         { height: 1080, label: 'MP4 1080p Full HD', badge: 'Full HD', badgeColor: '#ef4444', desc: 'Chất lượng cao nhất, cực kỳ sắc nét' },
+        { height: 720, label: 'MP4 720p HD', badge: 'HD 720p', badgeColor: '#0284c7', desc: 'Độ phân giải chuẩn HD sắc nét, âm thanh đầy đủ' },
         { height: 480, label: 'MP4 480p SD', badge: 'SD', badgeColor: '#a855f7', desc: 'Dung lượng nhẹ, phù hợp máy cấu hình vừa' },
         { height: 360, label: 'MP4 360p', badge: 'Nhanh nhất', badgeColor: '#22c55e', desc: 'Tải nhanh nhất, tiết kiệm dữ liệu' }
       ];
